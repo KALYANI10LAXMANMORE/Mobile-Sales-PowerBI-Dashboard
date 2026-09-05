@@ -29,7 +29,7 @@ The dashboard provides insights into mobile sales performance through different 
 
 ## 📸 Dashboard Preview
 
-![Mobile Sales Dashboard](Mobile_Sales_Dashboard.png)
+![Mobile Sales Dashboard]("C:\Users\morer\Downloads\mobile sales data.pbix")
 
 ## 📚 Learning
 
